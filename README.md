@@ -155,10 +155,9 @@ Possible future improvements for this project include:
 
 As part of the CodeAlpha Internship requirements, a project explanation video will be published on LinkedIn.
 
-**Status:** ⏳ Recording and publication scheduled
+**Status:** done ✅
 
-**LinkedIn Post Link:** *To be added after publication.*
-
+**LinkedIn Post Link:** [View LinkedIn Project Demonstration](https://www.linkedin.com/posts/prinkle-maheshwari-544417292_dataanalytics-webscraping-python-ugcPost-7468390840478982144-DwUt/)
 ---
 
 ## ⭐ Internship Progress
@@ -169,7 +168,7 @@ As part of the CodeAlpha Internship requirements, a project explanation video wi
 | Exploratory Data Analysis | ⏳ Pending |
 | Data Visualization | ⏳ Pending |
 | Sentiment Analysis | ⏳ Pending |
-| LinkedIn Video Publication | ⏳ Scheduled |
+| LinkedIn Video Publication | ✅ Completed |
 
 ---
 
@@ -193,7 +192,7 @@ This project was developed for educational purposes and as part of the CodeAlpha
 
 **GitHub Ready:** Yes
 
-**LinkedIn Publication:** Pending
+**LinkedIn Publication:** Yes
 
 ---
 
@@ -204,7 +203,7 @@ This project was developed for educational purposes and as part of the CodeAlpha
 BS Software Engineering Student | Data Analytics Intern
 
 - GitHub: [PrinkleMahshwari](https://github.com/PrinkleMahshwari)
-- LinkedIn: *[Link to be added]*
+- LinkedIn: [Project Demonstration Video](https://www.linkedin.com/posts/prinkle-maheshwari-544417292_dataanalytics-webscraping-python-ugcPost-7468390840478982144-DwUt/)
 - Project: **CodeAlpha_WebScraping**
 - Internship: **CodeAlpha Data Analytics Internship**
 
