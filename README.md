@@ -211,4 +211,8 @@ Thank you for visiting this repository. Feedback, suggestions, and improvements 
 
 ---
 
+## 🔍 SEO Keywords
+
+Web Scraping Project, Python Web Scraping, BeautifulSoup Tutorial, BeautifulSoup Project, Requests Library, Data Collection, Data Extraction, HTML Parsing, Python Automation, Data Analytics Project, CodeAlpha Internship, Books to Scrape Dataset, Web Data Extraction, CSV Export, Excel Export, Pandas Data Analysis, OpenPyXL, Python Portfolio Project, Data Cleaning, Data Processing, Web Scraper, E-commerce Data Scraping, Python Data Engineering, Data Pipeline Project, GitHub Portfolio Project, Python Internship Project, Real World Data Collection, Python Programming, Data Analytics Internship, Scraping Books to Scrape, Python Requests and BeautifulSoup.
+
 
